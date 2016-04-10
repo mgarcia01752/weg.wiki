@@ -6,6 +6,8 @@
 
 Using Raspbian, here’s how to install the Tangram ES library from the command line and execute the included sample code:
 
+`brew install cmake`
+
 `sudo apt-get update`
 
 `sudo apt-get install cmake g++-4.7 libcurl4-openssl-dev`
