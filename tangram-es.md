@@ -2,7 +2,7 @@
 
 [Tangram](https://github.com/tangrams/tangram-es)
 
-## INSTALLING TANGRAM ES
+## INSTALLING AND COMPILING TANGRAM ES
 
 Using Raspbian, here’s how to install the Tangram ES library from the command line and execute the included sample code:
 
@@ -13,6 +13,10 @@ Using Raspbian, here’s how to install the Tangram ES library from the command 
 `cd ~`
 
 `git clone https://github.com/tangrams/tangram-es.git`
+
+`export CXX=/usr/bin/g++-4.9`
+
+`git submodule update --init --recursive`
 
 `cd tangram-es`
 
