@@ -18,6 +18,10 @@ From this point you should be in the pi directory
 
 `cd /home/pi`
 
+Create a weg directory
+
+`mkdir weg`
+
 # Java Oracle Hotspot
 
 `sudo apt-get --purge remove openjdk-7-jre sudo apt-get --purge remove openjdk-7-jdk`
