@@ -30,3 +30,6 @@ Before we start, you will need to do the following steps in the order laid out t
 `git submodule init && git submodule update`
 
 `make rpi`
+
+# WEG
+
