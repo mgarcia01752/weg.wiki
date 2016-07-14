@@ -22,6 +22,10 @@ Create a weg directory
 
 `mkdir weg`
 
+`cd weg`
+
+From this point the following steps are done in the weg directory
+
 # Java Oracle Hotspot
 
 `sudo apt-get --purge remove openjdk-7-jre sudo apt-get --purge remove openjdk-7-jdk`
