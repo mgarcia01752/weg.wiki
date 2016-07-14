@@ -24,13 +24,30 @@ Before we start, you will need to do the following steps in the order laid out t
 
 `git clone https://github.com/mgarcia01752/weg.git`
 
+# Set Up Environment Variables
+
+# Configure OS for no UI
+
+# Added WEG Application to start-up(init.d)
+
+
 # Java Oracle Hotspot
 
 `sudo apt-get --purge remove openjdk-7-jre sudo apt-get --purge remove openjdk-7-jdk`
 
 `sudo apt-get install oracle-java7-jdk`
 
+**Check Installation**
+
 `java -version`
+
+**Response**
+
+java version "1.7.0_60"
+
+Java(TM) SE Runtime Environment (build 1.7.0_60-b19)
+
+Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)
 
 # Tangram-es
 
@@ -66,7 +83,4 @@ Before we start, you will need to do the following steps in the order laid out t
 `cd wiringPi`
 
 `./build`
-
-
-# WEG
 
