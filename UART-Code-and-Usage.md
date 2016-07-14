@@ -1,1 +1,0 @@
-[UART Code](http://www.raspberry-projects.com/pi/programming-in-c/uart-serial-port/using-the-uart)
