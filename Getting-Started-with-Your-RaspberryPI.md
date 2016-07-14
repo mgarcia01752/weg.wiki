@@ -22,7 +22,7 @@ Before we start, you will need to do the following steps in the order laid out t
 
 # Download WEG
 
-git clone 
+`git clone https://github.com/mgarcia01752/weg.git`
 
 # Java Oracle Hotspot
 
