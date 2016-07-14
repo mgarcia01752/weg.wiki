@@ -14,17 +14,15 @@ Before we start, you will need to do the following steps in the order laid out t
 
 # Starting Point
 
-From this point you should be in the pi directory
-
 `cd /home/pi`
-
-Create a weg directory
 
 `mkdir weg`
 
 `cd weg`
 
-From this point the following steps are done in the weg directory
+# Download WEG
+
+git clone 
 
 # Java Oracle Hotspot
 
