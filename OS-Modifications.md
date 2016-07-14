@@ -1,3 +1,0 @@
-### Rasprian OS
-
-## Modification
