@@ -14,6 +14,16 @@ Before we start, you will need to do the following steps in the order laid out t
 
 # Starting Point
 
+**Force Baud Rate to 115200**
+
+`sudo su ` 
+
+`echo force_turbo=1 >> /boot/config.txt`
+
+`exit`
+
+**Create WEG Directory**
+
 `cd /home/pi`
 
 `mkdir weg`
