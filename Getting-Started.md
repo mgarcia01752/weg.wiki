@@ -43,7 +43,9 @@ Before we start, you will need to do the following steps in the order laid out t
 
 # Java Oracle Hotspot
 
-`sudo apt-get --purge remove openjdk-7-jre sudo apt-get --purge remove openjdk-7-jdk`
+`sudo apt-get --purge remove openjdk-7-jre` 
+
+`sudo apt-get --purge remove openjdk-7-jdk`
 
 `sudo apt-get install oracle-java7-jdk`
 
