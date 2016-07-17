@@ -92,7 +92,5 @@ Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)
 
 `git pull origin`
 
-`cd wiringPi`
-
 `./build`
 
