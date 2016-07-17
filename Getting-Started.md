@@ -63,6 +63,8 @@ Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)
 
 # Tangram-es
 
+`cd /home/pi/weg`
+
 `sudo apt-get install cmake`
 
 `sudo apt-get update`
@@ -85,6 +87,8 @@ Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)
 
 
 # WiringPi
+
+`cd /home/pi/weg`
 
 `git clone git://git.drogon.net/wiringPi`
 
