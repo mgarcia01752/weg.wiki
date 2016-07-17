@@ -98,3 +98,11 @@ Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)
 
 `./build`
 
+# UART Serial IPC
+
+`cd /home/pi/weg/weg/uart-serial-ipc`
+
+`make DamCommSocket`
+
+`cd /home/pi/weg/weg`
+
