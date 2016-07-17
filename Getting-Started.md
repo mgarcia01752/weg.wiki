@@ -75,11 +75,11 @@ Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)
 
 `export CXX=/usr/bin/g++-4.9`
 
-`git submodule update --init --recursive`
-
 `cd tangram-es`
 
 `git submodule init && git submodule update`
+
+`git submodule update --init --recursive`
 
 `make rpi`
 
