@@ -106,3 +106,38 @@ Java HotSpot(TM) Client VM (build 24.60-b09, mixed mode)
 
 `cd /home/pi/weg/weg`
 
+# Installation Complete
+
+
+## Update WEG from GitHub
+
+**Update from Master**
+
+	cd /home/pi/weg
+	
+	git pull
+	
+	git merge origin
+
+	
+## Starting WEG Manually
+
+**Start DAS IPC**	
+
+	sudo /home/pi/weg/uart-serial-ipc/DamCommSocket -d
+	
+**Start WEG GUI**	
+	
+	sudo java -jar /home/pi/weg/WegStartupUI/dist/WegStartupUI.jar
+
+
+## PIC Reset Via GPIO via wiringPi
+
+	sudo gpio mode 4 out
+	
+	sudo gpio write 4 0
+	
+Wait 3 seconds
+	
+	sudo gpio write 4 1
+
